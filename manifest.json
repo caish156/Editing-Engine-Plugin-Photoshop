@@ -1,0 +1,48 @@
+{
+  "id": "Test-myr61a",
+  "name": "Editing Engine",
+  "version": "1.0.0",
+  "main": "index.html",
+
+  "host": {
+    "app": "PS",
+    "minVersion": "23.3.2"
+  },
+
+  "manifestVersion": 5,
+
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "vanilla",
+
+      "minimumSize": {
+        "width": 230,
+        "height":150
+      },
+
+      "maximumSize": {
+        "width": 230,
+        "height": 150
+      },
+
+      "preferredDockedSize": {
+        "width": 230,
+        "height":150
+      },
+
+      "preferredFloatingSize": {
+        "width": 230,
+        "height": 150
+      },
+
+      "label": {
+        "default": "Editing Engine"
+      }
+    }
+  ],
+
+  "requiredPermissions": {
+    "localFileSystem": "fullAccess"
+  }
+}

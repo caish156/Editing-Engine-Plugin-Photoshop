@@ -1,0 +1,31 @@
+body {
+  background: #2b2b2b;
+  color: white;
+  font-family: sans-serif;
+  padding: 10px;
+ }
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button {
+  height: 40px;
+  border: none;
+  border-radius: 6px;
+  background: #3a3a3a;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4a4a4a;
+}
+
+.check {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
