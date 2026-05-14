@@ -11,14 +11,42 @@
 
   "manifestVersion": 5,
 
+  "icons": [
+    {
+      "width": 48,
+      "height": 48,
+      "path": "dark@2x.png",
+      "scale": [2],
+      "theme": [
+        "darkest",
+        "dark",
+        "medium"
+      ]
+    }
+  ],
+
   "entrypoints": [
     {
       "type": "panel",
       "id": "vanilla",
 
+       "icons": [
+    {
+      "width": 48,
+      "height": 48,
+      "path": "dark@2x.png",
+      "scale": [2],
+      "theme": [
+        "darkest",
+        "dark",
+        "medium"
+      ]
+    }
+  ],
+
       "minimumSize": {
         "width": 230,
-        "height":150
+        "height": 150
       },
 
       "maximumSize": {
@@ -28,7 +56,7 @@
 
       "preferredDockedSize": {
         "width": 230,
-        "height":150
+        "height": 150
       },
 
       "preferredFloatingSize": {
